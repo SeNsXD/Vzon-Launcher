@@ -1,16 +1,19 @@
-﻿<div align="center">
+<div align="center">
   <img src="assets/logo.png" alt="Vzon Launcher" width="76" />
   <p><strong>VZON LAUNCHER · ANDROID</strong></p>
   <h1>A calmer home screen.<br />A phone that feels like yours.</h1>
   <p>A thoughtful Android launcher for your everyday apps, useful moments, and personal style.</p>
+  <p>Developed by<br /><img src="assets/xdnotlabs.png" alt="xdNOT Labs" width="180" /></p>
   <p>
     <a href="https://github.com/SeNsXD/Vzon-Launcher/releases"><strong>Get Vzon</strong></a>
     &nbsp;·&nbsp;
     <a href="#the-launcher">Explore the mockups</a>
     &nbsp;·&nbsp;
     <a href="https://github.com/SeNsXD/Vzon-Launcher/issues">Share feedback</a>
+    &nbsp;·&nbsp;
+    <a href="https://discord.gg/6MDtfNUqnt">Join Discord</a>
   </p>
-  <img src="assets/mockups/hero_cards.png" alt="Vzon Launcher home screen with weather, calendar, widgets, and app dock" width="300" />
+  <img src="assets/vzon_launcher_hero.png" alt="Vzon Launcher hero: home screen, app drawer, and news feed" width="100%" />
 </div>
 
 ---
@@ -98,6 +101,10 @@ Your phone is personal. Vzon’s privacy overview explains what stays on your de
 Visit [GitHub Releases](https://github.com/SeNsXD/Vzon-Launcher/releases) for available downloads and release notes. Follow the installation instructions included with each release.
 
 Have a question or an idea? [Open an issue](https://github.com/SeNsXD/Vzon-Launcher/issues) or join [Discussions](https://github.com/SeNsXD/Vzon-Launcher/discussions).
+
+## Join the community
+
+Join the [xdNOT Labs Discord](https://discord.gg/6MDtfNUqnt) for Vzon updates, questions, and community feedback.
 
 ## About this repository
 
